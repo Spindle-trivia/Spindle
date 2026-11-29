@@ -10,7 +10,9 @@ var SPINDLE_DATA = {
     ["Gangnam Style – PSY", 2012, "Despacito – Luis Fonsi", 2017],
     ["Umbrella – Rihanna", 2007, "Single Ladies – Beyoncé", 2008],
     ["Wannabe – Spice Girls", 1996, "...Baby One More Time – Britney Spears", 1998],
-    ["Rock Me Amadeus – Falco", 1985, "99 Luftballons – Nena", 1983]
+    ["Rock Me Amadeus – Falco", 1985, "99 Luftballons – Nena", 1983],
+    ["Yesterday – The Beatles", 1965, "Space Oddity – David Bowie", 1969],
+    ["Poker Face – Lady Gaga", 2008, "Bad Romance – Lady Gaga", 2009]
   ],
   // [emoji, answer, wrongOptions]
   emoji: [
@@ -21,7 +23,9 @@ var SPINDLE_DATA = {
     ["🚀👨", "Rocket Man", ["Space Oddity", "Man on the Moon", "Starman"]],
     ["🌞➡️", "Here Comes the Sun", ["Walking on Sunshine", "Sunny", "Sun Is Shining"]],
     ["☂️☔", "Umbrella", ["November Rain", "Singin' in the Rain", "Have You Ever Seen the Rain"]],
-    ["👧🌌💎", "Lucy in the Sky with Diamonds", ["Diamonds", "A Sky Full of Stars", "Starman"]]
+    ["👧🌌💎", "Lucy in the Sky with Diamonds", ["Diamonds", "A Sky Full of Stars", "Starman"]],
+    ["💃👑", "Dancing Queen", ["Dancing in the Dark", "Queen of the Night", "Dance Monkey"]],
+    ["9️⃣9️⃣🎈", "99 Luftballons", ["Up, Up and Away", "Red Red Wine", "Pop Muzik"]]
   ],
   // [titleWithGap, answer, wrongOptions, artist]
   gap: [
@@ -32,7 +36,9 @@ var SPINDLE_DATA = {
     ["Sweet Child o' ___", "Mine", ["Light", "Time", "Gold"], "Guns N' Roses"],
     ["Smells Like Teen ___", "Spirit", ["Angst", "Dreams", "Heart"], "Nirvana"],
     ["Hotel ___", "California", ["Paradise", "Babylon", "Royale"], "Eagles"],
-    ["Total Eclipse of the ___", "Heart", ["Sun", "Moon", "Mind"], "Bonnie Tyler"]
+    ["Total Eclipse of the ___", "Heart", ["Sun", "Moon", "Mind"], "Bonnie Tyler"],
+    ["Don't Stop ___", "Believin'", ["Dreaming", "Running", "Moving"], "Journey"],
+    ["Billie ___", "Jean", ["Joe", "Jones", "Holiday"], "Michael Jackson"]
   ],
   // [swatches, answer, wrongOptions]
   color: [
@@ -42,7 +48,9 @@ var SPINDLE_DATA = {
     [["#5ec4d6", "#7fd3e0", "#ffffff", "#2f8fa6"], "÷ (Divide) – Ed Sheeran", ["x (Multiply) – Ed Sheeran", "1989 – Taylor Swift", "25 – Adele"]],
     [["#2a1245", "#6a2c91", "#b47fd1", "#e8c6f0", "#1a1a1a"], "Purple Rain – Prince", ["SOUR – Olivia Rodrigo", "Lemonade – Beyoncé", "Thriller – Michael Jackson"]],
     [["#ffffff", "#f5f1e6", "#f2d21b", "#e3bf12", "#3a2a12"], "The Velvet Underground & Nico – The Velvet Underground", ["Sticky Fingers – The Rolling Stones", "Transformer – Lou Reed", "Horses – Patti Smith"]],
-    [["#c8102e", "#f2f2f2", "#c8102e", "#f2f2f2", "#4a6fa5", "#2d3e66"], "Born in the U.S.A. – Bruce Springsteen", ["Born to Run – Bruce Springsteen", "Back in Black – AC/DC", "Hotel California – Eagles"]]
+    [["#c8102e", "#f2f2f2", "#c8102e", "#f2f2f2", "#4a6fa5", "#2d3e66"], "Born in the U.S.A. – Bruce Springsteen", ["Born to Run – Bruce Springsteen", "Back in Black – AC/DC", "Hotel California – Eagles"]],
+    [["#8fb4d9", "#f2f2f2", "#1a1a1a", "#7a7a7a", "#4f6b3a"], "Abbey Road – The Beatles", ["Let It Be – The Beatles", "Revolver – The Beatles", "Help! – The Beatles"]],
+    [["#3f7fc1", "#f2c230", "#d6322b", "#2f9e5b", "#e86fa0"], "Sgt. Pepper's Lonely Hearts Club Band – The Beatles", ["Their Satanic Majesties Request – The Rolling Stones", "Pet Sounds – The Beach Boys", "Tommy – The Who"]]
   ],
   // list of [song, year] – four per set
   time: [
@@ -52,7 +60,9 @@ var SPINDLE_DATA = {
     [["Johnny B. Goode – Chuck Berry", 1958], ["Imagine – John Lennon", 1971], ["Vogue – Madonna", 1990], ["Umbrella – Rihanna", 2007]],
     [["Satisfaction – The Rolling Stones", 1965], ["Like a Virgin – Madonna", 1984], ["Hey Ya! – OutKast", 2003], ["Levitating – Dua Lipa", 2020]],
     [["Good Vibrations – The Beach Boys", 1966], ["Stayin' Alive – Bee Gees", 1977], ["Livin' on a Prayer – Bon Jovi", 1986], ["Hello – Adele", 2015]],
-    [["My Generation – The Who", 1965], ["Ein bisschen Frieden – Nicole", 1982], ["Mambo No. 5 – Lou Bega", 1999], ["Atemlos durch die Nacht – Helene Fischer", 2013]]
+    [["My Generation – The Who", 1965], ["Ein bisschen Frieden – Nicole", 1982], ["Mambo No. 5 – Lou Bega", 1999], ["Atemlos durch die Nacht – Helene Fischer", 2013]],
+    [["Yellow Submarine – The Beatles", 1966], ["Africa – Toto", 1982], ["Zombie – The Cranberries", 1994], ["Shake It Off – Taylor Swift", 2014]],
+    [["Ring of Fire – Johnny Cash", 1963], ["Y.M.C.A. – Village People", 1978], ["Gangsta's Paradise – Coolio", 1995], ["Get Lucky – Daft Punk", 2013]]
   ],
   // [artist, fourClues, wrongOptions]
   bio: [
@@ -63,7 +73,9 @@ var SPINDLE_DATA = {
     ["Bad Bunny", ["From Puerto Rico", "Most-streamed artist on Spotify 2020–2022", "Album “Un Verano Sin Ti” (2022)", "Hit: “Tití Me Preguntó”"], ["J Balvin", "Ozuna", "Daddy Yankee"]],
     ["Queen", ["Formed in 1970 in London", "Legendary Live Aid set in 1985", "Singer: Freddie Mercury", "Hit: “We Will Rock You”"], ["The Who", "Led Zeppelin", "Deep Purple"]],
     ["Kraftwerk", ["Formed in 1970 in Düsseldorf", "Pioneers of electronic pop", "Founders: Ralf Hütter and Florian Schneider", "Hit: “The Model”"], ["Tangerine Dream", "Depeche Mode", "Can"]],
-    ["Bob Marley", ["Born in 1945 in Jamaica", "Band: The Wailers", "Album “Exodus” (1977)", "Hit: “No Woman, No Cry”"], ["Jimmy Cliff", "Shaggy", "Toots Hibbert"]]
+    ["Bob Marley", ["Born in 1945 in Jamaica", "Band: The Wailers", "Album “Exodus” (1977)", "Hit: “No Woman, No Cry”"], ["Jimmy Cliff", "Shaggy", "Toots Hibbert"]],
+    ["Nena", ["Born in 1960 in Hagen", "Icon of the Neue Deutsche Welle", "Coach on “The Voice of Germany”", "Hit: “99 Luftballons”"], ["Nina Hagen", "Sandra", "Ina Müller"]],
+    ["Elvis Presley", ["Born in 1935 in Tupelo, Mississippi", "Served in the US Army in Germany", "Lived at Graceland in Memphis", "Hit: “Jailhouse Rock”"], ["Buddy Holly", "Jerry Lee Lewis", "Johnny Cash"]]
   ],
   // [song, knownArtist, answer, wrongOptions]
   duet: [
@@ -74,7 +86,9 @@ var SPINDLE_DATA = {
     ["Uptown Funk", "Mark Ronson", "Bruno Mars", ["Pharrell Williams", "Justin Timberlake", "Anderson .Paak"]],
     ["Islands in the Stream", "Dolly Parton", "Kenny Rogers", ["Johnny Cash", "Willie Nelson", "Elvis Presley"]],
     ["Don't Go Breaking My Heart", "Elton John", "Kiki Dee", ["Olivia Newton-John", "Dusty Springfield", "Cher"]],
-    ["Somebody That I Used to Know", "Gotye", "Kimbra", ["Lorde", "Sia", "Ladyhawke"]]
+    ["Somebody That I Used to Know", "Gotye", "Kimbra", ["Lorde", "Sia", "Ladyhawke"]],
+    ["Endless Love", "Diana Ross", "Lionel Richie", ["Stevie Wonder", "Marvin Gaye", "Smokey Robinson"]],
+    ["Just Give Me a Reason", "P!nk", "Nate Ruess", ["Brendon Urie", "Ed Sheeran", "Adam Levine"]]
   ],
   // [prompt, {c: common, m: medium, r: rare}] – free-text finale
   rare: [
@@ -102,6 +116,11 @@ var SPINDLE_DATA = {
       c: ["99 luftballons", "7 rings", "22", "1999", "summer of 69", "mambo no 5"],
       m: ["9 to 5", "two princes", "seven nation army", "500 miles", "99 problems", "three little birds", "2 become 1", "one love", "seven seas of rhye"],
       r: ["eight days a week", "five years", "4 minutes", "7 seconds", "two of us", "1979", "one week", "21 guns", "50 ways to leave your lover", "1 2 3 4"]
+    }],
+    ["Name a song with a city in the title", {
+      c: ["new york new york", "viva las vegas", "london calling", "barcelona", "chicago"],
+      m: ["waterloo", "streets of philadelphia", "walking in memphis", "san francisco", "moskau", "istanbul", "budapest", "new york groove", "philadelphia freedom"],
+      r: ["fairytale of new york", "last train to london", "ich war noch niemals in new york", "galway girl", "amsterdam", "kansas city", "detroit rock city", "winchester cathedral"]
     }]
   ]
 };
